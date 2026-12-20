@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snuhitha Challa | My Portfolio</title>
+    <meta name="description" content="Explore Snuhitha Challa's portfolio, technical skills and projects.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- WELCOME SCREEN -->
+<section id="welcomeScreen" class="welcome-screen">
+    <div class="welcome-content">
+        <div class="welcome-logo">SC<span>.</span></div>
+        <p class="eyebrow">WELCOME TO MY DIGITAL SPACE</p>
+
+        <h1>Hi, I'm <span>Snuhitha Challa</span></h1>
+        <p class="welcome-description">Turning Ideas Into Digital Reality.</p>
+        <p class="welcome-subtitle">Explore my creativity, technology and projects.</p>
+
+        <h2>Choose Your Experience</h2>
+
+        <div class="theme-options">
+
+            <button type="button" id="colorfulBtn" class="theme-card colorful-option">
+                <span class="theme-icon">🎨</span>
+                <h3>Colorful Creative</h3>
+                <p>Bright, vibrant and creative experience.</p>
+                <span class="theme-action">Explore Portfolio ↗</span>
+            </button>
+
+            <button type="button" id="developerBtn" class="theme-card developer-option">
+                <span class="theme-icon">⌨️</span>
+                <h3>Developer Mode</h3>
+                <p>Dark, modern and technology-inspired.</p>
+                <span class="theme-action">Explore Portfolio ↗</span>
+            </button>
+
+        </div>
+    </div>
+</section>
+
+<!-- MAIN PORTFOLIO -->
+<div id="portfolioApp" class="portfolio-app hidden">
+
+    <header class="navbar">
+        <a href="#" class="brand" id="brandHome">Snuhitha<span>.</span></a>
+
+        <nav>
+            <a href="#home" data-home>Home</a>
+            <a href="#projects" data-home>Projects</a>
+            <a href="#about" data-home>About</a>
+            <a href="#skills" data-home>Skills</a>
+            <a href="#contact" data-home>Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button id="themeToggle" class="small-btn" type="button" title="Switch theme">◐</button>
+            <button id="welcomeBtn" class="small-btn" type="button" title="Change experience">⌂</button>
+        </div>
+    </header>
+
+    <!-- HOME -->
+    <main id="homePage">
+
+        <section class="hero section" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+                <h1>Turning Ideas Into <span>Digital Reality.</span></h1>
+                <h2>I'm Snuhitha Challa</h2>
+
+                <p class="hero-description">
+                    A passionate developer and technology enthusiast exploring
+                    Python, Artificial Intelligence, Generative AI, Agentic AI
+                    and Web Development.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="primary-btn">Explore My Projects ↗</a>
+                    <a href="#contact" class="outline-btn">Let's Connect</a>
+                </div>
+
+                <div class="hero-tags">
+                    <span>Python</span>
+                    <span>AI & ML</span>
+                    <span>Generative AI</span>
+                    <span>Web Development</span>
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="hero-symbol">SC</div>
+                <span class="floating one">✦</span>
+                <span class="floating two">&lt;/&gt;</span>
+                <span class="floating three">✧</span>
+                <p>Dream · Code · Create</p>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section projects-section" id="projects">
+            <div class="section-heading">
+                <p class="eyebrow">MY WORK</p>
+                <h2>Featured <span>Projects</span></h2>
+                <p>Explore the ideas, technologies and development behind my work.</p>
+            </div>
+
+            <div id="projectGrid" class="project-grid"></div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About <span>Me</span></h2>
+            </div>
+
+            <div class="about-card">
+                <div class="about-symbol">SC</div>
+                <div>
+                    <h3>Snuhitha Challa</h3>
+                    <p>
+                        I am a B.Tech student at N.B.K.R Institute of Science
+                        and Technology, passionate about building useful
+                        digital solutions. I enjoy exploring Artificial
+                        Intelligence, software development and creative
+                        technology projects.
+                    </p>
+                    <p class="motto">Turning Ideas Into Digital Reality.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section" id="skills">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I WORK WITH</p>
+                <h2>My <span>Skills</span></h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card">🐍<h3>Python</h3></div>
+                <div class="skill-card">🤖<h3>AI & ML</h3></div>
+                <div class="skill-card">✨<h3>Generative AI</h3></div>
+                <div class="skill-card">🧠<h3>Agentic AI</h3></div>
+                <div class="skill-card">🗄️<h3>SQL</h3></div>
+                <div class="skill-card">📊<h3>Excel</h3></div>
+                <div class="skill-card">📈<h3>Power BI</h3></div>
+                <div class="skill-card">🌐<h3>Web Development</h3></div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="section">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I CAN DO</p>
+                <h2>My <span>Services</span></h2>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">💻<h3>Website Development</h3><p>Attractive and user-friendly websites.</p></div>
+                <div class="service-card">📢<h3>Advertisement Creation</h3><p>Creative digital advertisements.</p></div>
+                <div class="service-card">✍️<h3>Content Creation</h3><p>Engaging digital content.</p></div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">LET'S TALK</p>
+                <h2>Let's Create Something <span>Amazing</span></h2>
+                <p>Have an idea or project? Let's connect.</p>
+            </div>
+            <a class="primary-btn" href="mailto:snuhithachalla12@gmail.com">✉ Contact Me</a>
+            <p class="contact-email">snuhithachalla12@gmail.com</p>
+        </section>
+
+    </main>
+
+    <!-- PROJECT DETAIL -->
+    <main id="projectDetailPage" class="detail-page hidden">
+
+        <div class="detail-top">
+            <button type="button" id="backProjects" class="back-btn">← Back to Projects</button>
+            <span id="detailNumber"></span>
+        </div>
+
+        <section class="detail-hero">
+            <div>
+                <div id="detailIcon" class="detail-icon"></div>
+                <p class="eyebrow">PROJECT SHOWCASE</p>
+                <h1 id="detailTitle"></h1>
+                <p id="detailTagline"></p>
+            </div>
+            <div id="detailVisual" class="detail-visual"></div>
+        </section>
+
+        <div class="detail-layout">
+            <div class="detail-main">
+
+                <section class="detail-block">
+                    <h2>💡 Project Introduction</h2>
+                    <p id="detailIntroduction"></p>
+                </section>
+
+                <section class="detail-block">
+                    <h2>🎯 Why I Created This Project</h2>
+                    <p id="detailPurpose"></p>
+                </section>
+
+                <section class="detail-block">
+                    <h2>⚙️ Technologies Used</h2>
+                    <div id="detailTech" class="tech-list"></div>
+                </section>
+
+                <section class="detail-block">
+                    <h2>🚀 Development Process</h2>
+                    <div id="detailSteps" class="steps-list"></div>
+                </section>
+
+                <section class="detail-block">
+                    <h2>⭐ Key Features</h2>
+                    <ul id="detailFeatures"></ul>
+                </section>
+
+                <section class="detail-block">
+                    <h2>🔄 How It Works</h2>
+                    <p id="detailWorkflow"></p>
+                </section>
+
+                <section class="detail-block">
+                    <h2>💼 Practical Uses</h2>
+                    <p id="detailUses"></p>
+                </section>
+
+                <section class="detail-block">
+                    <h2>📚 What I Learned</h2>
+                    <p id="detailLearning"></p>
+                </section>
+            </div>
+
+            <aside class="detail-sidebar">
+                <h3>Project Preview</h3>
+                <div id="detailSnapshot" class="snapshot-visual"></div>
+                <p class="snapshot-note">
+                    Illustrative preview. Actual project screenshots will replace
+                    this when supplied.
+                </p>
+                <h3>Category</h3>
+                <p id="detailCategory"></p>
+                <h3>Technology Stack</h3>
+                <p id="detailTechShort"></p>
+            </aside>
+        </div>
+
+        <div class="detail-bottom">
+            <button type="button" id="previousProject" class="outline-btn">← Previous Project</button>
+            <button type="button" id="nextProject" class="primary-btn">Next Project →</button>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>Made with ♥ by <strong>Snuhitha Challa</strong></p>
+        <p>Turning Ideas Into Digital Reality.</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
